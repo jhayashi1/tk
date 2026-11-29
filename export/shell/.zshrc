@@ -7,12 +7,6 @@ for file in ~/autoload/*; do
   source "$file"
 done
 
-# Lazy-load thefuck — initialize on first use
-fuck() {
-  unfunction fuck
-  eval "$(thefuck --alias)"
-  fuck "$@"
-}
 export DOCKER_HOST=unix://$HOME/.docker/run/docker.sock
 export COPILOT_CUSTOM_INSTRUCTIONS_DIRS="~/.copilot/copilot-instructions.md"
 

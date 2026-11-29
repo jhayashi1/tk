@@ -1,7 +1,6 @@
 alias ghpr='gh pr create --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)"'
 alias ghprd='gh pr create --draft --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)"'
 alias ghprw='gh pr create --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)" --web'
-alias frick="fuck"
 alias cwd="pwd | pbcopy"
 alias approve='gh pr review --approve' 
 alias ghdiff='gh pr diff' 
