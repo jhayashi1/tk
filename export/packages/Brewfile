@@ -1,0 +1,243 @@
+tap "anomalyco/tap"
+tap "drone/drone"
+tap "int128/kubelogin"
+tap "jandedobbeleer/oh-my-posh"
+tap "kreuzwerker/taps"
+tap "oven-sh/bun"
+tap "thezoraiz/ascii-image-converter", "https://github.com/TheZoraiz/homebrew-ascii-image-converter"
+# Static checker for GitHub Actions workflow files
+brew "actionlint"
+# General-purpose data compression with high compression ratio
+brew "xz"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Microsoft Azure CLI 2.0
+brew "azure-cli"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Draw boxes around text
+brew "boxes"
+# Core application library for C
+brew "glib"
+# Vector graphics library with cross-device output support
+brew "cairo"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Cryptographic recipes and primitives for Python
+brew "cryptography"
+# XML 1.0 parser
+brew "expat"
+# Modern, maintained replacement for ls
+brew "eza"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU awk utility
+brew "gawk"
+# Library and utilities for processing GIFs
+brew "giflib"
+# GitHub command-line tool
+brew "gh"
+# OpenType text shaping engine
+brew "harfbuzz"
+# Framework for layout and rendering of i18n text
+brew "pango"
+# Interpreter for PostScript and PDF
+brew "ghostscript"
+# GIF image/animation creator/editor
+brew "gifsicle"
+# Quickly rewrite git repository history
+brew "git-filter-repo"
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Task is a task runner/build tool that aims to be simpler and easier to use
+brew "go-task"
+# Library access to GnuPG
+brew "gpgme"
+# ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
+brew "libheif"
+# Image processing tools collection
+brew "graphicsmagick"
+# GNU grep, egrep and fgrep
+brew "grep"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Kubernetes package manager
+brew "helm"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
+# Image manipulation library
+brew "jpeg"
+# Easy way to access the system keyring service from python
+brew "keyring"
+# Postgres C API library
+brew "libpq"
+# Library to render SVG files using Cairo
+brew "librsvg"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# CLI for Mermaid library
+brew "mermaid-cli"
+# Simple tool to make locally trusted development certificates
+brew "mkcert"
+# Fast, highly customisable system info script
+brew "neofetch"
+# Port scanning utility for large networks
+brew "nmap"
+# Libraries for security-enabled client and server applications
+brew "nss"
+# Manage multiple Node.js versions
+brew "nvm"
+# High performance message passing library
+brew "open-mpi"
+# Open source distributed and RESTful search engine
+brew "opensearch"
+# Spec-driven development (SDD) for AI coding assistants
+brew "openspec"
+# Fast, disk space efficient package manager
+brew "pnpm"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Python version management
+brew "pyenv"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.11"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
+# Ruby version manager
+brew "rbenv"
+# Pack repository contents into a single AI-friendly file
+brew "repomix"
+# Safe, concurrent, practical language
+brew "rust"
+# Display and control your Android device
+brew "scrcpy"
+# 7-Zip is a file archiver with a high compression ratio
+brew "sevenzip"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Tool to build, change, and version infrastructure
+brew "terraform"
+# Tool to generate documentation from Terraform modules
+brew "terraform-docs"
+# Thin wrapper for Terraform e.g. for locking state
+brew "terragrunt"
+# Linter for Terraform files
+brew "tflint"
+# Programmatically correct mistyped console commands
+brew "thefuck"
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Image processing library
+brew "vips"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# CLI tool for running Yeoman generators
+brew "yo"
+# Fish-like fast/unobtrusive autosuggestions for zsh
+brew "zsh-autosuggestions"
+# OpenCode V2 - the AI coding agent for the terminal
+brew "anomalyco/tap/opencode-v2", trusted: true
+# A kubectl plugin for Kubernetes OpenID Connect authentication
+brew "int128/kubelogin/kubelogin", trusted: true
+# Convert images into ascii art
+brew "thezoraiz/ascii-image-converter/ascii-image-converter", trusted: true
+# Command-line tools for building and debugging Android apps
+cask "android-commandlinetools"
+# Android SDK component
+cask "android-platform-tools"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
+# Provides developers secure tunnels to share local web services
+cask "devtunnel"
+cask "font-meslo-lg-nerd-font"
+cask "insomnium"
+# Animated screen capture application
+cask "licecap"
+# Move and resize windows using keyboard shortcuts or snap areas
+cask "rectangle"
+# System monitor for the menu bar
+cask "stats"
+vscode "42crunch.vscode-openapi"
+vscode "4ops.terraform"
+vscode "akamud.vscode-theme-onedark"
+vscode "amazonwebservices.aws-toolkit-vscode"
+vscode "beardedbear.beardedtheme"
+vscode "bierner.markdown-mermaid"
+vscode "boto3typed.boto3-ide"
+vscode "brittanychiang.halcyon-vscode"
+vscode "buenon.scratchpads"
+vscode "davidanson.vscode-markdownlint"
+vscode "dbaeumer.vscode-eslint"
+vscode "docker.docker"
+vscode "dracula-theme.theme-dracula"
+vscode "eamodio.gitlens"
+vscode "editorconfig.editorconfig"
+vscode "esbenp.prettier-vscode"
+vscode "gabrielgrinberg.auto-run-command"
+vscode "github.vscode-github-actions"
+vscode "github.vscode-pull-request-github"
+vscode "golang.go"
+vscode "hashicorp.terraform"
+vscode "janisdd.vscode-edit-csv"
+vscode "ms-azuretools.vscode-containers"
+vscode "ms-azuretools.vscode-docker"
+vscode "ms-playwright.playwright"
+vscode "ms-python.autopep8"
+vscode "ms-python.black-formatter"
+vscode "ms-python.debugpy"
+vscode "ms-python.isort"
+vscode "ms-python.pylint"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-toolsai.jupyter"
+vscode "ms-toolsai.jupyter-keymap"
+vscode "ms-toolsai.jupyter-renderers"
+vscode "ms-toolsai.vscode-jupyter-cell-tags"
+vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "ms-vscode-remote.remote-containers"
+vscode "ms-vscode.cpptools"
+vscode "ms-vscode.live-server"
+vscode "ms-vsliveshare.vsliveshare"
+vscode "mushan.vscode-paste-image"
+vscode "naumovs.color-highlight"
+vscode "nicolasvuillamy.vscode-groovy-lint"
+vscode "orta.vscode-jest"
+vscode "pkief.material-icon-theme"
+vscode "pomdtr.excalidraw-editor"
+vscode "redhat.java"
+vscode "redhat.vscode-yaml"
+vscode "vitest.explorer"
+vscode "vscjava.migrate-java-to-azure"
+vscode "vscjava.vscode-gradle"
+vscode "vscjava.vscode-java-debug"
+vscode "vscjava.vscode-java-dependency"
+vscode "vscjava.vscode-java-pack"
+vscode "vscjava.vscode-java-test"
+vscode "vscjava.vscode-maven"
+vscode "xabikos.javascriptsnippets"
+vscode "zhuangtongfa.material-theme"
+go "github.com/rhysd/actionlint/cmd/actionlint"
+go "github.com/jhayashi1/ascii-tui"
+go "golang.org/x/tools/gopls"
+go "honnef.co/go/tools/cmd/staticcheck"
+uv "graphifyy", with: ["anthropic"]
+krew "krew"
+krew "oidc-login"
+npm "chrome-devtools-mcp"
+npm "corepack"
+npm "pnpm"
+npm "typescript-language-server"
+npm "typescript"

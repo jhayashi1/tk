@@ -1,0 +1,11 @@
+---
+description: Interview me relentlessly about a plan or design until we reach shared understanding
+---
+
+Interview me relentlessly about every aspect of this plan or design: $ARGUMENTS
+
+Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+
+Ask the questions one at a time.
+
+If a question can be answered by exploring the codebase, explore the codebase instead of asking me.

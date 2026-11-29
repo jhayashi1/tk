@@ -1,0 +1,6 @@
+chrome-devtools-mcp
+corepack
+npm
+pnpm
+typescript-language-server
+typescript

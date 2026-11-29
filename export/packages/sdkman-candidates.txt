@@ -1,0 +1,13 @@
+$HOME/.sdkman/candidates/gradle/:
+8.12.1
+
+$HOME/.sdkman/candidates/groovy/:
+4.0.25
+
+$HOME/.sdkman/candidates/java/:
+11.0.26-amzn
+17.0.19-amzn
+8.0.502-zulu
+
+$HOME/.sdkman/candidates/maven/:
+3.9.16

@@ -1,0 +1,13 @@
+alias ghpr='gh pr create --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)"'
+alias ghprd='gh pr create --draft --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)"'
+alias ghprw='gh pr create --body-file .github/pull_request_template.md --title "$(git log --reverse --format=%s $(git merge-base main HEAD)..HEAD | head -n 1)" --web'
+alias frick="fuck"
+alias cwd="pwd | pbcopy"
+alias approve='gh pr review --approve' 
+alias ghdiff='gh pr diff' 
+alias chrome="open -a 'Google Chrome'"
+alias codei="code-insiders"
+alias get-messages='aws sqs get-queue-attributes --attribute-names ApproximateNumberOfMessages --queue-url'
+alias duck="python3 ~/.duck_frames/play.py"
+alias bup="brew update && brew upgrade --yes --greedy"
+alias copilot='command copilot --yolo --model claude-opus-5.5 --reasoning-effort high'

@@ -1,0 +1,6 @@
+Legend: production dependency, optional only, dev only
+
+$HOME/Library/pnpm/global/v11 (PRIVATE)
+│
+│   dependencies:
+└── @pnpm/exe@11.12.0

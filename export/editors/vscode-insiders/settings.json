@@ -1,0 +1,139 @@
+{
+    "[dockercompose]": {
+        "editor.autoIndent": "advanced",
+        "editor.defaultFormatter": "redhat.vscode-yaml",
+        "editor.insertSpaces": true,
+        "editor.quickSuggestions": {
+            "comments": false,
+            "other": true,
+            "strings": true
+        },
+        "editor.tabSize": 2
+    },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features",
+        "editor.formatOnSave": true
+    },
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true
+    },
+    "auto-run-command.rules": [
+        {
+            "command": "workbench.action.toggleScreencastMode",
+            "condition": "always",
+            "message": "Enable screencast mode"
+        }
+    ],
+    "chat.mcp.access": "all",
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "cursor-global": true,
+        "cursor-workspace": true,
+        "windsurf": true
+    },
+    "chat.tools.terminal.autoApprove": {
+        "npm run coverage": true,
+        "npm test": true
+    },
+    "diffEditor.ignoreTrimWhitespace": false,
+    "docker.extension.enableComposeLanguageServer": false,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+    "editor.minimap.enabled": false,
+    "editor.suggestSelection": "first",
+    "eslint.rules.customizations": [
+        {
+            "rule": "complexity",
+            "severity": "off"
+        }
+    ],
+    "eslint.useFlatConfig": true,
+    "eslint.validate": [
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact",
+    ],
+    "files.exclude": {
+        "**/.DS_Store": true,
+        "**/.git": true
+    },
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true
+    },
+    "github.copilot.editor.enableCodeActions": false,
+    "github.copilot.enable": {
+        "*": false,
+        "markdown": false,
+        "plaintext": false,
+        "scminput": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "javascript.suggest.autoImports": true,
+    "javascript.validate.enable": false,
+    "jest.runMode": "on-demand",
+    "js/ts.implicitProjectConfig.checkJs": true,
+    "pylint.args": [
+        "--disable=C0111", // disable docstring for file
+        "--disable=C0411", // disable docstring for functions
+        "--max-line-length=120"
+    ],
+    // "[terraform]": {
+    //     "editor.formatOnSave": true,
+    //     "editor.defaultFormatter": "hashicorp.terraform",
+    //     "editor.tabSize": 2,
+    // },
+    // "[terraform-vars]": {
+    //     "editor.tabSize": 2 
+    // },
+    "remote.autoForwardPortsSource": "hybrid",
+    "screencastMode.fontSize": 24,
+    "screencastMode.keyboardOptions": {
+        "showCommandGroups": true,
+        "showKeys": false,
+        "showSingleEditorCursorMoves": false
+    },
+    "screencastMode.keyboardOverlayTimeout": 1500,
+    "screencastMode.mouseIndicatorColor": "#FF000000",
+    "screencastMode.verticalOffset": 5,
+    "security.workspace.trust.untrustedFiles": "open",
+    "terminal.integrated.defaultProfile.osx": "zsh",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "terminal.integrated.shellIntegration.enabled": true,
+    "typescript.preferences.includePackageJsonAutoImports": "on",
+    "typescript.suggest.autoImports": true,
+    "typescript.tsserver.maxTsServerMemory": 4096,
+    "vitest.debugExclude": [
+        "<node_internals>/**",
+        "**/node_modules/**"
+    ],
+    "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+    "workbench.colorCustomizations": {},
+    "workbench.colorTheme": "Atom One Dark",
+    "workbench.editorAssociations": [
+        {
+            "filenamePattern": "*.ipynb",
+            "viewType": "jupyter.notebook.ipynb"
+        }
+    ],
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.startupEditor": "none",
+    "aws.telemetry": false,
+    "window.zoomLevel": 1,
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "chat.tools.terminal.outputLocation": "chat"
+}

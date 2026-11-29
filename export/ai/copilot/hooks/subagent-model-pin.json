@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "matcher": "Agent|Task",
+        "command": "bash ~/.copilot/hooks/pin-subagent-model.sh",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

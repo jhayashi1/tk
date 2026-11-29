@@ -1,0 +1,60 @@
+{
+  "renderMarkdown": true,
+  "theme": "github",
+  "colorMode": "github",
+  "voice": {
+    "selectedModel": "nemotron-speech-streaming-en-0.6b-generic-cpu:3"
+  },
+  "beep": true,
+  "copyOnSelect": true,
+  "includeCoAuthoredBy": false,
+  "subagents": {
+    "default": {
+      "model": "claude-sonnet-5.5"
+    },
+    "agents": {
+      "research": {
+        "model": "claude-sonnet-5"
+      }
+    }
+  },
+  "logLevel": "all",
+  "showReasoning": true,
+  "showTimestamps": true,
+  "terminalProgress": true,
+  "stream": true,
+  "model": "claude-opus-5.5",
+  "effortLevel": "high",
+  "contextTier": "long_context",
+  "footer": {
+    "showYolo": true
+  },
+  "extraKnownMarketplaces": {
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "codex@openai-codex": true
+  },
+  "disabledSkills": [
+    "frontend-styling",
+    "mcp-servers",
+    "api-error-triage",
+    "tui-design",
+    "codex:gpt-5-4-prompting",
+    "codex:codex-result-handling",
+    "codex:codex-cli-runtime",
+    "codex:result",
+    "codex:setup",
+    "codex:status",
+    "codex:transfer",
+    "codex:cancel"
+  ],
+  "defaultPermissionMode": "allow-all",
+  "defaultMode": "interactive",
+  "inlineImages": false
+}

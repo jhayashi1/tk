@@ -1,0 +1,17 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+approvals_reviewer = "user"
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["@playwright/mcp@latest"]
+
+[mcp_servers.chrome-devtools]
+command = "npx"
+args = ["-y", "chrome-devtools-mcp@latest", "--no-usage-statistics"]
+
+[desktop]
+followUpQueueMode = "steer"
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = false
+dock-icon-preference = "codex-system"

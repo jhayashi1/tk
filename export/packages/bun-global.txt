@@ -1,0 +1,4 @@
+$HOME/.bun/install/global node_modules (297)
+├── @tobilu/qmd@2.5.2
+├── ocx@2.0.7
+└── skills@1.7.0

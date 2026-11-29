@@ -1,0 +1,20 @@
+[user]
+	name = <your name>
+	email = <your email>
+[alias]
+	a = add
+	c = commit
+	p = !git push -u origin $(git branch --show-current)
+	s = status
+	st = status
+	chm = checkout main
+	chmp = "!git checkout main; git pull"
+	cmp = "!f() { git add . && git commit -m \"$1\" && git push -u origin $(git branch --show-current); }; f"
+	dlc = diff --cached HEAD^
+	pnv = push --no-verify
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
