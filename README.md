@@ -1,5 +1,14 @@
 # Archive of Tools that I use
 
+## New MacBook setup
+
+Installs zsh, Starship, git, iTerm2, VS Code, Node, Python and Java configs on an Apple Silicon Mac. Run it from Terminal.app:
+
+```sh
+git clone https://github.com/jhayashi1/tk.git
+./tk/setup-mac.sh
+```
+
 ## Terminal tools
 
 ### [Tabby](https://tabby.sh/)
