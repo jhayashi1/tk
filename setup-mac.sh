@@ -7,7 +7,7 @@ set -euo pipefail
 EXPORT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/export"
 BACKUP_DIR="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
 
-ZSH_SCRIPTS="aws fzf npm nvm pnpm pyenv sdkman ssh starship"
+ZSH_SCRIPTS="aws fzf npm nvm pnpm pyenv sdkman ssh starship zsh"
 NODE_VERSION=24
 NPM_GLOBALS="chrome-devtools-mcp typescript typescript-language-server"
 BUN_GLOBALS="@tobilu/qmd@2.5.2 ocx@2.0.7 skills@1.7.0"
@@ -51,6 +51,12 @@ if [[ "$(uname -s)" != "Darwin" || "$(uname -m)" != "arm64" ]]; then
   exit 1
 fi
 
+if [[ ! -f "$EXPORT_DIR/shell/.zshrc" ]]; then
+  echo "Missing $EXPORT_DIR/shell/.zshrc. Run this script from a full clone of the repo:" >&2
+  echo "  git clone https://github.com/jhayashi1/tk.git && ./tk/setup-mac.sh" >&2
+  exit 1
+fi
+
 step "Homebrew"
 if [[ ! -x /opt/homebrew/bin/brew ]] && ! command -v brew >/dev/null 2>&1; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -60,8 +66,7 @@ if [[ -x /opt/homebrew/bin/brew ]]; then
 fi
 
 step "Command line tools"
-brew install gh fzf eza boxes starship awscli
-brew install thefuck || warn "Could not install thefuck; the 'fuck' command will not work"
+brew install gh fzf eza boxes starship awscli zsh-autosuggestions zsh-syntax-highlighting
 brew install --cask font-meslo-lg-nerd-font || warn "Could not install the Meslo Nerd Font"
 
 step "Zsh config"
